@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  color: #ede31a;
+  background-color: #704021;
+}
+
+header {
+  text-align: center;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  align-items: center;
+}
+
+section {
+  background-color: #8c4e24;
+  border-radius: 5px;
+  border: 1px solid #ede31a;
+  padding: 15px;
+  width: 50vw;
+}
+
+.textInput {
+  width: 100%;
+  height: 35px;
+  border: 2px solid #ede31a;
+  border-radius: 5px;
+}
+
+input {
+  margin-bottom: 15px;
+  color: #704021;
+}
+
+#bookFormIsComplete {
+  cursor: pointer;
+}
+
+button {
+  background-color: #ede31a;
+  border-radius: 5px;
+  height: 35px;
+  border: 0px;
+  color: #704021;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+button:disabled {
+  background-color: #c5bc0f;
+  cursor: not-allowed;
+}
+
+#bookForm button,
+#searchBook button {
+  width: 100%;
+}
+
+button#editBook {
+  width: 49%;
+  float: left;
+}
+
+button#cancelEdit {
+  width: 49%;
+  float: right;
+}
+
+#bookForm button:hover,
+#searchBook button:hover {
+  background-color: #c5bc0f;
+}
+
+button#bookFormSubmit span {
+  color: #704021;
+  font-weight: bold;
+}
+
+.bookData {
+  border: 1px solid #ede31a;
+  border-radius: 5px;
+  color: #ede31a;
+  width: 95%;
+  margin: auto;
+  padding-inline: 15px;
+  box-shadow: 10px 10px 2px 0px #704021;
+}
+
+.bookData div {
+  margin-bottom: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+[data-testid="bookItemIsCompleteButton"] {
+  background-color: #19bf40;
+  color: #ede31a;
+  border: 1px solid #ede31a;
+}
+
+[data-testid="bookItemIsCompleteButton"]:hover {
+  background-color: #139231;
+}
+
+[data-testid="bookItemDeleteButton"] {
+  background-color: #d61c1c;
+  color: #ede31a;
+  border: 1px solid #ede31a;
+}
+
+[data-testid="bookItemDeleteButton"]:hover {
+  background-color: #a91616;
+}
+
+[data-testid="bookItemEditButton"] {
+  background-color: #1c44d6;
+  color: #ede31a;
+  border: 1px solid #ede31a;
+}
+
+[data-testid="bookItemEditButton"]:hover {
+  background-color: #1636a9;
+}
+
+.dataWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
